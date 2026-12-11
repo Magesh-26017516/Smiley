@@ -1,5 +1,5 @@
 # Ex07 Smiley Drawing using HTML5 Canvas
-## Date:
+## Date:11-11-2026
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
 ## DESIGN STEPS:
@@ -22,7 +22,7 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
-
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -110,9 +110,9 @@ Validate the HTML and CSS code and execute the web application in Localhost.
   </script>
 </body>
 </html>
+```
 
 ## OUTPUT
-
 
 <img width="1600" height="844" alt="WhatsApp Image 2026-12-11 at 9 52 08 AM" src="https://github.com/user-attachments/assets/4b352846-7dc4-4216-adb9-a9c20756a792" />
 
